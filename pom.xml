@@ -33,7 +33,7 @@
 		<spring-cloud.version>2025.1.4</spring-cloud.version>
 		<!-- Spring Modulith 2.1.1 trae ArchUnit 1.4.2, que no lee clases de Java 27 (major 71) y deja el arranque sin clases. -->
 		<archunit.version>1.5.1</archunit.version>
-		<jib-maven-plugin.version>3.5.2</jib-maven-plugin.version>
+		<jib-maven-plugin.version>3.5.3</jib-maven-plugin.version>
 		<!-- Misma etiqueta que el compose (Q-2): las pruebas corren contra la versión que se despliega. -->
 		<postgres.imagen>postgres:18.6-alpine</postgres.imagen>
 	</properties>
